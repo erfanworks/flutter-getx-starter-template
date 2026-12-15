@@ -1,17 +1,58 @@
-# getx_template_2026
+# Flutter GetX Starter Template
 
-A new Flutter project.
+**A Flutter starter template with GetX — project structure, routing, networking (Dio), and base setup to kickstart new apps.**
+
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/GetX-8E24AA?style=for-the-badge&logo=flutter&logoColor=white" alt="GetX" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License" />
+</p>
+
+## Overview
+
+A production-shaped Flutter starter template built around GetX. It provides the structure, routing, networking, and realtime plumbing I use as the foundation for client apps — so a new project starts with working architecture instead of boilerplate hunting.
+
+## What's Inside
+
+- **Organized project structure** — screens, services, routes, widgets, constants, and utilities in predictable places
+- **GetX routing** — named routes with a central route table
+- **Networking layer** — Dio configured with logging and a service pattern for REST APIs
+- **Realtime ready** — Socket.IO client wired into the service layer
+- **Session handling** — SharedPreferences-backed persistence
+- **UI helpers** — shared widgets and shimmer loading placeholders
+- **App bootstrap** — an initializer that sets up dependencies before `runApp`
+
+## Project Structure
+
+```
+lib/
+  screens/     Feature screens
+  service/     API and socket services
+  routes/      GetX route definitions
+  widget/      Shared widgets
+  constant/    App constants (colors, strings, endpoints)
+  utils/       Helpers and shared utilities
+  initializer.dart   Dependency and service initialization
+  main.dart    Entry point
+```
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/erfanworks/flutter-getx-starter-template.git
+cd flutter-getx-starter-template
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+To start a new app from this template, rename the package in `pubspec.yaml`, update the app name/bundle IDs, and point the service layer at your API base URL.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## License
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
+
+## Developer
+
+Built by [Md. Erfan Hasnat](https://github.com/erfanworks) — Flutter Developer | iOS & Android Apps | Full-Cycle Product Dev.
+Portfolio: https://shawon-flutter.vercel.app
